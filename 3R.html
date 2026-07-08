@@ -1,0 +1,163 @@
+<style>
+
+.head{
+    background-video: url("C:\Users\Nadun\Videos\Recording 2026-07-05 103648.mp4");
+    text-align: center;
+    text-transform: Uppercase;
+    font-size: 100px;
+    font-weight: bold;
+    font-family: Times New Roman, Times, serif;
+    color: rgb(240, 29, 96);
+    border: 2px solid rgb(29, 26, 26);
+    border-radius: 40px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: transparent;
+    padding: 10px 30px;
+    display: block;
+    margin: 20px auto;
+}
+.header-container{
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.bg-video{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+body{
+    border: 2px solid rgb(29, 26, 26);   
+     background-color: rgb(250, 253, 253);
+    background-size: cover;
+    padding: 10px;
+    text-align: center;
+}
+
+
+p{
+    text-align: center;
+    font-size: 18px;
+}
+
+
+.main-image{
+    opacity: 0.6;
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: fit-content;
+    margin: 20px auto;
+}
+.main-image:hover{
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+
+.btn{
+   background-color: rgb(8, 92, 247);
+    height: 80px;
+    width: 180px;
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px;
+    color:white;
+    border: 2px solid rgb(208, 197, 197);
+
+    background-size: cover;
+    background-position: center;
+}
+.btn:hover{
+    opacity: 0.8;
+    transition: opacity 0.5s ease-in-out;
+}
+.btn:active{
+    background-color: rgb(167, 230, 233);
+    color: rgb(87, 153, 211);
+    opacity: 0.6;
+    transition: opacity 0.9s ease-in-out;
+}
+
+/* Button images */
+
+.btnI{
+    background-image: url("image villa.jpg");
+}
+
+
+.btnT{
+    background-image: url("logo.jpg");
+}
+
+
+.btnM{
+    background-image: url("images/moments.jpg");
+}
+
+
+.btn:hover{
+    opacity:0.7;
+}
+
+
+</style>
+
+
+<button class="head">
+    <h1>3R International</h1>
+</button>
+
+
+<p>
+Welcome to 3R International, your trusted partner in sustainable solutions.
+We are committed to reducing waste, reusing resources, and recycling materials
+to create a greener future for all.
+</p>
+
+<p>
+Our mission is to provide innovative and eco-friendly products and services
+that help businesses and communities minimize their environmental impact.
+</p>
+
+
+<img class="main-image" src="C:\Users\Nadun\OneDrive - University of Kelaniya\Desktop\moments by 3r villa\image villa.jpg" alt="villa image">
+
+
+<button class="btn btnI">
+    3R International
+</button>
+
+<button class="btn btnT">
+    3R Travels
+</button>
+
+<button class="btn btnM">
+    Moments By 3R
+</button>
+
+
+<div class="header-container">
+
+    <video autoplay muted loop class="bg-video">
+        <source src="Recording 2026-07-05 103648.mp4" type="video/mp4">
+    </video>
+
+    <button class="head">
+        3R International
+    </button>
+
+</div>
